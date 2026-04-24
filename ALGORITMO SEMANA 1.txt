@@ -1,0 +1,7 @@
+5. Escribe un algoritmo de mínimo 6 pasos para explicar: Cómo compartir información confiable en internet.
+RTA: -Identificar la información que deseas compartir.
+     -Revisar si la fuente es confiable.
+     -Confirmar que la información sea verdadera y actual.
+     -Pensar si puede afectar a otras personas.
+     -Compartir la información de manera responsable.
+     -Corregir el contenido si descubres que es incorrecto.
